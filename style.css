@@ -1,0 +1,11 @@
+*{
+    background-color: rgb(170, 101, 74);
+}
+
+
+div p{
+    background-color: rgb(211, 211, 64);
+    color: rgb(175, 71, 53);
+    font-size: 20px;
+    text-align: center;
+}
